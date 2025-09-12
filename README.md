@@ -11,7 +11,7 @@ The following topics are covered:
 1. **Linear Regression** – Introduction to supervised regression, fitting a line to data.
 2. **Logistic Regression** – Binary classification using logistic models.
 3. **Naive Bayes** – Probabilistic classification using Bayes' theorem.
-4. **Decision Tree & Random Forest** – Tree-based models for classification and regression.
+4. **Decision Tree & Random Forest** – Tree-based models for classification.
 5. **K-Means Clustering** – Introduction to unsupervised learning and clustering.
 6. **Support Vector Machine (SVM)** – Classification using maximum-margin hyperplanes.
 7. **Multi-Layer Perceptron (MLP)** – A gentle introduction to deep learning with neural networks.
