@@ -20,7 +20,9 @@ The following topics are covered:
 ## 📂 Structure
 
 ├── datasets/          # Datasets used for each notebook
-├── notebooks/         # 7 Jupyter/Colab notebooks, one per topic
+
+├── notebooks/         # 7 Colab notebooks, one per topic
+
 └── README.md          # Project documentation
 
 
